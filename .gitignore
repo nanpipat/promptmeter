@@ -1,7 +1,5 @@
 node_modules/
 dist/
-dist-electron/
-.env
-*.dmg
-*.zip
 release/
+.DS_Store
+*.log
